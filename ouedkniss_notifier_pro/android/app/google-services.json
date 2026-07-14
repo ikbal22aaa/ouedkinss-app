@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209650454559",
+    "project_id": "ouedkniss-3824e",
+    "storage_bucket": "ouedkniss-3824e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209650454559:android:bb8655041c50e1be19452a",
+        "android_client_info": {
+          "package_name": "com.ouedkniss.ouedkniss_notifier_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn3oidO-IoZZ1SekDirVv6RZVLmqWSGRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
